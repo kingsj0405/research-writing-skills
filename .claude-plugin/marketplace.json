@@ -1,0 +1,18 @@
+{
+  "name": "research-writing-skills",
+  "description": "Claude Code skills for technical reports, research papers and their figures.",
+  "owner": {
+    "name": "Sejong Yang"
+  },
+  "plugins": [
+    {
+      "name": "research-writing",
+      "description": "Skills for technical reports, research papers and their figures: reader-first structure, figure style, and a multi-phase paper check.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sejong Yang"
+      },
+      "source": "./plugins/research-writing"
+    }
+  ]
+}

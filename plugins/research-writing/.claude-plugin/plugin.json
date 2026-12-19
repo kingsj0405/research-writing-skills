@@ -1,0 +1,7 @@
+{
+  "name": "research-writing",
+  "description": "Skills for technical reports, research papers and their figures.",
+  "version": "0.1.0",
+  "author": {"name": "Sejong Yang"},
+  "license": "MIT"
+}
